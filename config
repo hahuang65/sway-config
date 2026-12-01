@@ -208,6 +208,7 @@ exec test -x /usr/lib/pam_kwallet_init && /usr/lib/pam_kwallet_init
 
 # 1Password ssh agent
 exec /usr/lib/polkit-kde-authentication-agent-1
+exec /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
 exec 1password --silent
 
 # Plex MPV Shim
